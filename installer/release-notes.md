@@ -7,6 +7,9 @@ A tiny, free Windows tray app that puts your windows back where they belong afte
 
 Anchor isn't code-signed yet, so Windows may say "Windows protected your PC". Click **More info → Run anyway**.
 
+### What's new in 1.0.1
+- **Join our Discord** in the settings window and the tray menu, to reach the Opifex Studios community.
+
 ### What's in 1.0
 - Puts windows back automatically after sleep, unlocking, the screen waking, monitors turning off and on, and game resolution changes. No clicks needed.
 - Recognises your monitors by model and serial, with a separate memory for each monitor setup and each resolution.

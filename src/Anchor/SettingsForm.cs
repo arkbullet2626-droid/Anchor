@@ -53,6 +53,7 @@ sealed class SettingsForm : Form
         {
             Text = "by Opifex Studios. Your windows stay anchored where you put them.", AutoSize = true, ForeColor = SystemColors.GrayText,
         });
+        col.Controls.Add(new DiscordLink { Margin = new Padding(0, 6, 0, 0) });
 
         col.Controls.Add(Heading("General"));
         col.Controls.Add(_startup = Check("Start Anchor when Windows starts", _s.StartWithWindows));

@@ -47,12 +47,13 @@ sealed class TrayApp : ApplicationContext
         var settings = new ToolStripMenuItem("Settings...", null, (_, _) => ShowSettings());
         _update = new ToolStripMenuItem("Update available", null, (_, _) => Open(UpdateCheck.ReleasesPage))
         { Visible = false, Font = new Font(SystemFonts.MenuFont ?? Control.DefaultFont, FontStyle.Bold) };
+        var discord = new ToolStripMenuItem("Join our Discord", null, (_, _) => DiscordLink.OpenInvite());
         var quit = new ToolStripMenuItem("Quit", null, (_, _) => Quit());
 
         var menu = new ContextMenuStrip();
         menu.Items.AddRange(new ToolStripItem[]
         {
-            _header, _update, new ToolStripSeparator(), _restore, _save, _undo, _pause, new ToolStripSeparator(), settings, quit,
+            _header, _update, new ToolStripSeparator(), _restore, _save, _undo, _pause, new ToolStripSeparator(), settings, discord, quit,
         });
         menu.Opening += (_, _) => RefreshMenu();
 
